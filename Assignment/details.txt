@@ -1,0 +1,78 @@
+IFB343 Assessment 1 Secure software design and development: Details
+Overview
+Task description
+You are given SecureNotes (app_vul.py), an intentionally vulnerable Flask web application running at http://localhost:5001. Your task is to:
+
+Identify and demonstrate three vulnerabilities of your choice from the application — record your screen showing each attack in action.
+Fix each vulnerability by editing app_vul.py — provide the original and corrected code, and show that the attack no longer works.
+Justify your fixes in a short table — map each vulnerability to a CIA/AAA principle, one industry framework reference, and one control from a security standard of your choice (Security Design Review, Secure Development Best Practices, ASD ISM, or ISO 27001).
+Submit a screen recording (max 10 minutes) for the first two tasks and a brief group report using the provided template (800–2,000 words).
+
+ 
+
+Expectations for the use of generative artificial intelligence (GenAI)
+GenAI tools may be used to help understand concepts, but submitted code and analysis must be original. Please add a section for GenAI statement, the statement should include how you have used GenAI to complete this assessment. 
+
+ 
+
+Assessment Instruction: Assessment1_Instructions.docxDownload Assessment1_Instructions.docx
+
+Submission Template: GroupNo_SSD_Report.docxDownload GroupNo_SSD_Report.docx
+
+ 
+
+The assessment demonstration will be conducted during your tutorial session in Week 6. 
+
+ 
+
+Unit Learning Outcomes assessed
+ULO 1: Explain the fundamental principles of secure software development, including the role of security requirements in software development.
+
+ULO 2: Analyse robust software security through innovative IT solutions to drive business success by protecting assets and fostering trust.
+
+ULO 3: Apply technical knowledge of software security to identify common security vulnerabilities in software systems.
+
+ 
+
+Details
+Estimated time for completion	Weighting	Group or Individual	How I will be assessed
+10 hours	
+30% of final grade
+
+Group	Using a 7-Point grading scale
+ 
+
+What you need to do
+Choose any three vulnerability types from the given list in Assessment1_Instruction file: 
+
+For each chosen vulnerability:
+
+Demonstrate the attack on the live application and record your screen showing it works
+Fix the vulnerability by editing app_vul.py — show the corrected code and prove the attack no longer succeeds
+Justify your fix in a short table linking it to a CIA/AAA principle, one framework reference, and one control from a security standard of your choice
+You will need to demonstrate your work during the Tutorial Sessions in Week 6. 
+
+Please note that your assessment will not be marked if you do not demonstrate your work. If you have any questions, please talk to your tutor.
+
+ 
+
+What to submit
+1. Screen Recording: Shows Step 1 attacks + Step 2 fix evidence. MP4 or MOV, max 10 min each file. Filename: StudentID_SSD_DV.mp4, StudentID_SSD_FV.mp4. You do not need to upload the recordings on Canvas, please store the recording file on the Desktop of your VM.
+
+2. Brief Report (.docx or PDF)    Use the Submission Template. Contains: vulnerability descriptions, before/after code, fix explanations, framework table. Word limit: 800 – 2,000 words. Filename: GroupNo_SSD_Report.docx
+
+How to submit
+Upload your report to the Assessment 1 submission link. The submission link will be available from 23 March. The assessment is due on 02 April; this assessment has an additional 48-hour window available for late submissions.
+
+ 
+
+	
+Important
+After uploading your assignment, you should click the Submit button. You will see a submitted date and time appear at the top of your screen. Unless you see this date and time, your assignment has not been successfully submitted and you should contact HiQ at askqut@qut.edu.au or 3138 2000. You can also check that your assignment has been submitted by clicking on the Grades link. You should see the date and time (in the "Submitted" column) beside the name of the assessment task.
+
+Feedback
+Under normal circumstances, you will receive marks for each criterion via a Canvas rubric within 10-15 working days of submission. Click on Grades to see your results. Usually the reason for each choice of mark is self-evident, the marker will include some written feedback about your performance. You should use this feedback to strengthen your performance in the next assessment item. 
+
+Moderation
+All staff who are assessing your work meet to discuss and compare their judgements before marks or grades are finalised.
+
