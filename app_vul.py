@@ -316,8 +316,8 @@ def dashboard():
         notes.append({
             'id':         row['id'],
             'user_id':    row['user_id'],
-            'title':      Markup(row['title']),    # ❌ XSS: raw HTML rendered
-            'content':    Markup(row['content']),  # ❌ XSS: raw HTML rendered
+            'title':      row['title'],    # ✅ Jinja2 auto-escapes HTML
+            'content':    row['content'],  # ✅ Jinja2 auto-escapes HTML
             'created_at': row['created_at']
         })
 
